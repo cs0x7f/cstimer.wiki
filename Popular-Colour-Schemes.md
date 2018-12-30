@@ -1,5 +1,7 @@
 Top 100 most popular colour schemes collected by Baidu statistics.
 
+NOTICE: click the link below will update and override the color scheme used by cstimer. You'd better backup your settings (by export to file or server) before click them.
+
 https://cstimer.net/#000#efc#fdd#fbb#00f#ff0#000
 
 https://cstimer.net/#fff#000#555#888#aaa#000#aaa
