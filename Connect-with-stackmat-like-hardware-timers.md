@@ -4,7 +4,7 @@ Here's a diagram how a hardware timer works with csTimer.
 
 [ Hardware timer ] --> (2.5mm to 3.5mm adapter) --> [ Internal sound card --> Browser --> csTimer ]
 
-However, the signal from hardware timer might be distorted. And for most cases, the distortion is due to unexpected behaviour of the sound card and the browser, e.g. noise/echo cancellation procedure. Especially for mobile devices, there is few options to affect the behaviour of the system and browser.
+However, the signal from hardware timer might be distorted. And for most cases, the distortion is due to unexpected behaviour of the sound card and the browser, e.g. noise/echo cancellation procedure. Especially for mobile devices, there is few option to affect the behaviour of the system and browser.
 
 To fix these problems, we find a robust solution with aid of external sound card and native application, whose diagram is as follows.
 
