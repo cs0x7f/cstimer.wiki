@@ -8,7 +8,7 @@ However, the signal from hardware timer might be distorted. And for most cases, 
 
 To fix these problems, we find a robust solution with aid of external sound card and native application, whose diagram is as follows.
 
-[ Hardware timer ] --> (2.5mm to 3.5mm adapter) --> [ External sound card ] --> (USB/Type C/etc.) --> [ Native app --> csTimer ]
+[ Hardware timer ] --> (2.5mm to 3.5mm adapter) --> [ External sound card ] --> (USB/Bluetooth/etc.) --> [ Native app --> csTimer ]
 
 External sound card: I use [Vention USB External Sound Card]. I'm not sure whether any kinds of external sound card works as expected.
 For the native app, I wrote a beta version for android, which is available at [cstimer_stackmat.apk](https://cstimer.net/cstimer_stackmat.apk)
