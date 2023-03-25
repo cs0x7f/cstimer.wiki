@@ -1,8 +1,8 @@
 # Introduction
 
 This is a tool developed for blindfold solvers, and currently there are two main functions
-	1. Scramble to states that meet specific conditions
-	2. Show encoding
+1. Scramble to states that meet specific conditions
+2. Show encoding
 
 # Scramble
 
@@ -25,3 +25,32 @@ If you want to do exercises for specific states, this tool can help you generate
 # Encoding
 
 This part calculates the complete blindfold encoding (including in-place flip blocks and small loops) based on the specified buffer block. The coding here is not necessarily reasonable (especially the handling of in-place flip blocks) is for informational purposes only. You can set up your encoding table in Scheme, just enter the encoding of each surface in the order of URF UFL ULB ULB UB UF UL DL DB FR FL BL BR BR.
+
+
+# 介绍
+
+这是为盲拧玩家专门开发的小工具，目前主要有两个功能
+1. 打乱出满足特定条件的状态
+2. 显示编码
+
+# 打乱功能
+
+如果你想针对特定的状态进行突击练习，这个工具可以帮你生成这样的状态。目前可以支持的筛选项及用法说明如下。
+1. 奇偶性
+	在“Corner”的左边有一个选项，可以选择置换的奇偶性（我们知道棱块和角块的奇偶性永远是一样的）
+2. 缓冲块
+	在“buffer”行，你可以选择缓冲块，同时也可以选择缓冲块的状态。“any”表示任意，“ok”表示以还原，“flip”表示原地翻转，“move”表示在某个循环里，“not ok”表示未还原.
+3. 固定一些块的状态
+	在“fixed”行，你可以指定某一些块的状态（还原或原地翻转）。这里直接填块的名称，表示这个块的状态是以还原。如果在名称后加上“+”，表示这个块的状态是原地翻转。例如“ULB UFR DBL+”表示ULB和UFR两个块是还原的，DBL原地翻转。需要特别注意，这个选项对缓冲块无效。另外块的名称必须与缓冲块选项里的一致，否则会无法识别。
+4. 原地翻转块的数量
+	在“flip”行，你可以指定原地翻转块的数量范围。这里原地翻转的块不包括缓冲块。
+5. 小循环数量
+	在“ex-cyc”行，你可以指定小循环的数量范围。这里小循环的意思是，所有不包含缓冲块的循环的数量。特别的，原地翻转不认为是循环。
+6. 编码长度
+	在“#codes”行，你可以指定编码长度的数量范围。这里编码长度只包括编码所有循环，不包括所有原地翻转的块。
+7. 显示满足筛选条件的状态概率
+	在“probs”行，你可以查看填写了筛选条件后这样的状态出现的概率。如果这个概率特别小（<1e-8），会直接显示满足条件的状态数。
+
+# 编码功能
+
+这一部分可以根据指定的缓冲块计算完整的盲拧编码（包括原地翻转块和小循环）。这里的编码不一定合理（特别是对原地翻转块的处理）仅供参考。你可以在Scheme里设置你的编码表，只需要按照URF UFL ULB UBR DFR DLF DBL DRB UR UF UL UB DR DF DL DB FR FL BL BR的顺序输入每一个面的编码就可以。
