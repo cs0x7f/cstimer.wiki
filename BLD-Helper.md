@@ -22,6 +22,8 @@ If you want to do exercises for specific states, this tool can help you generate
 7. Displays the probability of a state that meets the filter conditions
 	In the "probs" line, you can check the probability of such a state after filling in the filter conditions. If this probability is particularly small (< 1e-8), the number of states that meet the condition will be directly displayed.
 
+When you're done filtering, change the scramble type to "3x3x3 => BLD Helper". If you modify the filter conditions, you need to manually click "Next Scramble" to generate a scramble that meets the conditions.
+
 # Encoding
 
 This part calculates the complete blindfold encoding (including in-place flip blocks and small loops) based on the specified buffer block. The coding here is not necessarily reasonable (especially the handling of in-place flip blocks) is for informational purposes only. You can set up your encoding table in Scheme, just enter the encoding of each surface in the order of URF UFL ULB ULB UB UF UL DL DB FR FL BL BR BR.
@@ -50,6 +52,8 @@ This part calculates the complete blindfold encoding (including in-place flip bl
 	在“#codes”行，你可以指定编码长度的数量范围。这里编码长度只包括编码所有循环，不包括所有原地翻转的块。
 7. 显示满足筛选条件的状态概率
 	在“probs”行，你可以查看填写了筛选条件后这样的状态出现的概率。如果这个概率特别小（<1e-8），会直接显示满足条件的状态数。
+
+完成筛选以后，请在将打乱类型改成“3x3x3 => 盲拧助手”。如果修改了过滤条件，需要手动点击“下一个打乱”生成满足条件的打乱。
 
 # 编码功能
 
