@@ -26,7 +26,7 @@ When you're done filtering, change the scramble type to "3x3x3 => BLD Helper". I
 
 # Encoding
 
-This part calculates the complete blindfold encoding (including in-place flip blocks and small loops) based on the specified buffer block. The coding here is not necessarily reasonable (especially the handling of in-place flip blocks) is for informational purposes only. You can set up your encoding table in Scheme, just enter the encoding of each surface in the order of UFR UFL UBL UBR DFR DFL DBL DBR UR UF UL UB DR DF DL DB FR FL BL.
+This part calculates the complete blindfold encoding (including in-place flip blocks and small loops) based on the specified buffer block. The coding here is not necessarily reasonable (especially the handling of in-place flip blocks) is for informational purposes only. You can set up your encoding table in Scheme, just enter the encoding of each surface in the order of UFR UFL UBL UBR DFR DFL DBL DBR UR UF UL UB DR DF DL DB FR FL BL BR.
 
 
 # 介绍
@@ -57,4 +57,4 @@ This part calculates the complete blindfold encoding (including in-place flip bl
 
 # 编码功能
 
-这一部分可以根据指定的缓冲块计算完整的盲拧编码（包括原地翻转块和小循环）。这里的编码不一定合理（特别是对原地翻转块的处理）仅供参考。你可以在Scheme里设置你的编码表，只需要按照UFR UFL UBL UBR DFR DFL DBL DBR UR UF UL UB DR DF DL DB FR FL BL的顺序输入每一个面的编码就可以。
+这一部分可以根据指定的缓冲块计算完整的盲拧编码（包括原地翻转块和小循环）。这里的编码不一定合理（特别是对原地翻转块的处理）仅供参考。你可以在Scheme里设置你的编码表，只需要按照UFR UFL UBL UBR DFR DFL DBL DBR UR UF UL UB DR DF DL DB FR FL BL BR的顺序输入每一个面的编码就可以。
