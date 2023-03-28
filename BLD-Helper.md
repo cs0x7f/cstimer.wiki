@@ -12,7 +12,7 @@ If you want to do exercises for specific states, this tool can help you generate
 2. Buffer block
 	In the "buffer" line, you can select the buffer block, and you can also select the state of the buffer block. "any" means any states, "ok" means solved, "flip" means flipped in place, "move" means in a loop, "not ok" means not solved.
 3. Fixed the state of some blocks
-	In the "fixed" line, you can specify the state of certain blocks (solved or in-place flip). The name of the block is directly filled in here, indicating that the state of the block is solved. If you add "+" to the name, it means that the state of the block is flipped in place. For example, "ULB UFR DBL+" means that the "ULB" and "UFR" blocks are solved, and the DBL is flipped in place. It is important to note that this option has no effect on the buffer block. In addition, the name of input blocks must in "URF" "UFL" "ULB" "ULB" "UB" "UF" "UL" "DL" "DB" "FR" "FL" "BL" "BR" "BR", otherwise it will not be recognized.
+	In the "fixed" line, you can specify the state of certain blocks (solved or in-place flip). The name of the block is directly filled in here, indicating that the state of the block is solved. If you add "+" to the name, it means that the state of the block is flipped in place. For example, "ULB UFR DBL+" means that the "ULB" and "UFR" blocks are solved, and the DBL is flipped in place. It is important to note that this option has no effect on the buffer block. In addition, the name of the block must be consistent with the options of the buffer block, otherwise it will not be recognized.
 4. The number of in-place flip blocks
 	In the "flip" line, you can specify the range of the number of in-place flip blocks. Blocks flipped in place here do not include buffer blocks.
 5. The number of external cycles
@@ -43,7 +43,7 @@ This part calculates the complete blindfold encoding (including in-place flip bl
 2. 缓冲块
 	在“buffer”行，你可以选择缓冲块，同时也可以选择缓冲块的状态。“any”表示任意，“ok”表示以还原，“flip”表示原地翻转，“move”表示在某个循环里，“not ok”表示未还原.
 3. 固定一些块的状态
-	在“fixed”行，你可以指定某一些块的状态（还原或原地翻转）。这里直接填块的名称，表示这个块的状态是以还原。如果在名称后加上“+”，表示这个块的状态是原地翻转。例如“ULB UFR DBL+”表示ULB和UFR两个块是还原的，DBL原地翻转。需要特别注意，这个选项对缓冲块无效。另外块的名称必须与缓冲块选项里的一致，否则会无法识别。
+	在“fixed”行，你可以指定某一些块的状态（还原或原地翻转）。这里直接填块的名称，表示这个块的状态是以还原。如果在名称后加上“+”，表示这个块的状态是原地翻转。例如“ULB UFR DBL+”表示ULB和UFR两个块是还原的，DBL原地翻转。需要特别注意，这个选项对缓冲块无效。另外块的名称必须与缓冲块的选项们一致，否则会无法识别。
 4. 原地翻转块的数量
 	在“flip”行，你可以指定原地翻转块的数量范围。这里原地翻转的块不包括缓冲块。
 5. 小循环数量
